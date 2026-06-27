@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360">
+  <defs>
+    <linearGradient id="b" x1="0" x2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="12" fill="url(#b)"/>
+  <g transform="translate(36,36)">
+    <rect x="0" y="0" width="520" height="120" rx="12" fill="rgba(255,255,255,0.06)"/>
+    <g transform="translate(42,20)" fill="#fff">
+      <rect x="0" y="0" width="90" height="90" rx="12" fill="rgba(255,255,255,0.12)"/>
+      <g transform="translate(20,18)" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.96">
+        <path d="M8 48 C24 12, 66 12, 84 48" />
+        <path d="M16 32 L36 32" />
+      </g>
+    </g>
+    <text x="12" y="170" font-family="Poppins,Inter,Arial" font-size="28" fill="#fff">Deep Learning Specialization</text>
+    <text x="12" y="196" font-family="Inter,Arial" font-size="13" fill="rgba(255,255,255,0.9)">Neural networks · CNNs · Transformers</text>
+  </g>
+</svg>

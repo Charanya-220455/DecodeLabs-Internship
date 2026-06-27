@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Learning Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">
+        <span class="logo-icon" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="lg" x1="0" x2="1">
+                <stop offset="0" stop-color="#6b8cff" />
+                <stop offset="1" stop-color="#8a4ef6" />
+              </linearGradient>
+            </defs>
+            <rect x="4" y="4" width="56" height="56" rx="12" fill="url(#lg)" opacity="0.14"/>
+            <path d="M20 36c0-8.837 7.163-16 16-16s16 7.163 16 16-7.163 16-16 16S20 44.837 20 36z" stroke="#9fb7ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="rgba(255,255,255,0.02)"/>
+            <circle cx="32" cy="26" r="4" fill="#fff" opacity="0.95"/>
+            <circle cx="44" cy="36" r="3" fill="#7ce0e0"/>
+            <circle cx="20" cy="36" r="3" fill="#ffd580"/>
+          </svg>
+        </span>
+        <span class="logo-text">AI Learning Hub</span>
+      </a>
+      <nav class="nav" id="mainNav">
+        <ul class="nav-list">
+          <li><a href="#roadmaps">Roadmaps</a></li>
+          <li><a href="#tools">Tools</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#careers">Careers</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#contact" class="cta">Get Started</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+          <div class="hero-content">
+          <h1><span id="heroType" data-text="Master AI, Machine Learning & Data Science"></span></h1>
+          <p class="lead">Structured learning paths, curated tools, and project-based courses to launch and accelerate your AI career.</p>
+          <div class="hero-ctas">
+            <a href="#roadmaps" class="btn primary">Explore Roadmaps</a>
+            <a href="#courses" class="btn ghost">Browse Courses</a>
+          </div>
+          <ul class="stats">
+            <li><strong>120+</strong> Lessons</li>
+            <li><strong>40+</strong> Tools</li>
+            <li><strong>10+</strong> Career Paths</li>
+          </ul>
+        </div>
+        <div class="hero-art">
+          <img src="assets/ai-illustration.svg" alt="AI illustration" />
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmaps" class="section roadmaps">
+      <div class="container">
+        <h2>Learning Roadmaps</h2>
+        <p class="section-sub">Curated paths for key AI domains — beginner to advanced.</p>
+        <div class="cards-grid">
+          <article class="card roadmap" tabindex="0">
+            <div class="card-icon blue">AI</div>
+            <h3>Artificial Intelligence</h3>
+            <p>Foundations, logic, knowledge representation, and AI applications.</p>
+            <a class="card-link" href="#">View Path →</a>
+          </article>
+          <article class="card roadmap" tabindex="0">
+            <div class="card-icon purple">ML</div>
+            <h3>Machine Learning</h3>
+            <p>Supervised, unsupervised, feature engineering and model evaluation.</p>
+            <a class="card-link" href="#">View Path →</a>
+          </article>
+          <article class="card roadmap" tabindex="0">
+            <div class="card-icon cyan">DS</div>
+            <h3>Data Science</h3>
+            <p>Data wrangling, visualization, statistical inference and pipelines.</p>
+            <a class="card-link" href="#">View Path →</a>
+          </article>
+          <article class="card roadmap" tabindex="0">
+            <div class="card-icon indigo">DL</div>
+            <h3>Deep Learning</h3>
+            <p>Neural networks, CNNs, RNNs, Transformers, and optimization strategies.</p>
+            <a class="card-link" href="#">View Path →</a>
+          </article>
+          <article class="card roadmap" tabindex="0">
+            <div class="card-icon teal">Gen</div>
+            <h3>Generative AI</h3>
+            <p>GANs, diffusion models, large language models, and creative AI systems.</p>
+            <a class="card-link" href="#">View Path →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tools" class="section tools">
+      <div class="container">
+        <h2>Featured AI Tools</h2>
+        <p class="section-sub">Interactive tools and frameworks to build with today.</p>
+        <div class="tools-grid">
+          <div class="tool card" tabindex="0">
+            <div class="tool-icon"><i class="fa-solid fa-cubes" aria-hidden="true"></i></div>
+            <h4>TensorFlow</h4>
+            <p>End-to-end open-source platform for machine learning.</p>
+          </div>
+          <div class="tool card" tabindex="0">
+            <div class="tool-icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></div>
+            <h4>PyTorch</h4>
+            <p>Flexible deep learning framework with rich research ecosystem.</p>
+          </div>
+          <div class="tool card" tabindex="0">
+            <div class="tool-icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></div>
+            <h4>Hugging Face</h4>
+            <p>State-of-the-art models, datasets, and transformers library.</p>
+          </div>
+          <div class="tool card" tabindex="0">
+            <div class="tool-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+            <h4>scikit-learn</h4>
+            <p>Classic ML algorithms with simple APIs for prototyping.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="section courses">
+      <div class="container">
+        <h2>Course Recommendations</h2>
+        <p class="section-sub">Hands-on courses and projects to build your portfolio.</p>
+        <div class="courses-grid">
+          <article class="course card">
+            <img src="assets/course-ml.svg" alt="Intro to Machine Learning thumbnail"/>
+            <div class="course-body">
+              <h4>Intro to Machine Learning</h4>
+              <p>Supervised learning, evaluation metrics, and real-world projects.</p>
+              <a class="btn small" href="#">Start Course</a>
+            </div>
+          </article>
+          <article class="course card">
+            <img src="assets/course-dl.svg" alt="Deep Learning Specialization thumbnail"/>
+            <div class="course-body">
+              <h4>Deep Learning Specialization</h4>
+              <p>Neural networks, CNNs, RNNs, and transformer architectures.</p>
+              <a class="btn small" href="#">Start Course</a>
+            </div>
+          </article>
+          <article class="course card">
+            <!-- inlined SVG thumbnail for Generative Models & LLMs to avoid external load issues -->
+            <svg class="course-thumb" xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Generative Models and LLMs thumbnail">
+              <defs>
+                <linearGradient id="g" x1="0" x2="1">
+                  <stop offset="0" stop-color="#7c3aed"/>
+                  <stop offset="1" stop-color="#06b6d4"/>
+                </linearGradient>
+              </defs>
+              <rect width="100%" height="100%" rx="12" fill="url(#g)" />
+              <g transform="translate(28,28)">
+                <rect x="0" y="0" width="544" height="132" rx="12" fill="rgba(255,255,255,0.06)" />
+                <g transform="translate(18,18)">
+                  <g fill="#fff" opacity="0.95">
+                    <rect x="0" y="0" width="44" height="18" rx="6" fill-opacity="0.16" />
+                    <rect x="56" y="0" width="38" height="18" rx="6" fill-opacity="0.12" />
+                    <rect x="106" y="0" width="60" height="18" rx="6" fill-opacity="0.14" />
+                    <rect x="178" y="0" width="26" height="18" rx="6" fill-opacity="0.12" />
+                    <rect x="214" y="0" width="72" height="18" rx="6" fill-opacity="0.14" />
+                    <rect x="296" y="0" width="44" height="18" rx="6" fill-opacity="0.12" />
+                  </g>
+                  <path d="M384 8 L404 8 L396 0 Z" fill="#fff" opacity="0.95" />
+                </g>
+                <g transform="translate(48,54)">
+                  <rect x="0" y="0" width="120" height="80" rx="8" fill="rgba(255,255,255,0.08)" />
+                  <g transform="translate(12,12)" fill="#fff" opacity="0.95">
+                    <rect x="0" y="0" width="96" height="12" rx="4" fill-opacity="0.16" />
+                    <rect x="0" y="20" width="96" height="12" rx="4" fill-opacity="0.12" />
+                    <rect x="0" y="40" width="96" height="12" rx="4" fill-opacity="0.08" />
+                  </g>
+                  <path d="M140 18 C172 8, 220 8, 252 18" stroke="#fff" stroke-width="3" stroke-opacity="0.9" fill="none" stroke-linecap="round" />
+                  <path d="M140 38 C172 28, 220 28, 252 38" stroke="#fff" stroke-width="2" stroke-opacity="0.7" fill="none" stroke-linecap="round" />
+                </g>
+                <g transform="translate(220,60)">
+                  <rect x="0" y="0" width="260" height="96" rx="12" fill="rgba(255,255,255,0.06)" />
+                  <text x="16" y="30" font-family="Poppins,Inter,Arial" font-size="16" fill="#fff">"The quick brown fox...</text>
+                  <text x="16" y="54" font-family="Inter,Arial" font-size="12" fill="rgba(255,255,255,0.9)">Tokens, sampling, temperature</text>
+                </g>
+                <text x="12" y="180" font-family="Poppins,Inter,Arial" font-size="22" fill="#fff">Generative Models & LLMs</text>
+                <text x="12" y="204" font-family="Inter,Arial" font-size="12" fill="rgba(255,255,255,0.9)">GANs · Diffusion · Transformers · Prompting</text>
+              </g>
+            </svg>
+            <div class="course-body">
+              <h4>Generative Models & LLMs</h4>
+              <p>Training and fine-tuning generative models and LLM workflows.</p>
+              <a class="btn small" href="#">Start Course</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="careers" class="section careers">
+      <div class="container">
+        <h2>AI Career Paths</h2>
+        <p class="section-sub">Roles and skills to target in the AI industry.</p>
+        <div class="career-list">
+          <div class="career card">
+            <h4>Machine Learning Engineer</h4>
+            <p>Build and deploy models, feature engineering, MLOps practices.</p>
+          </div>
+          <div class="career card">
+            <h4>Data Scientist</h4>
+            <p>Data analysis, experimentation, storytelling with data.</p>
+          </div>
+          <div class="career card">
+            <h4>Research Scientist</h4>
+            <p>New model architectures, publications, and advanced math.</p>
+          </div>
+          <div class="career card">
+            <h4>AI Product Manager</h4>
+            <p>Productizing ML features, roadmap, stakeholder communication.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resources" class="section resources">
+      <div class="container">
+        <h2>Resources</h2>
+        <p class="section-sub">Curated articles, tutorials, and datasets.</p>
+        <div class="resources-grid">
+          <article class="resource card">
+            <h4>Understanding Transformers</h4>
+            <p>Explains the transformer architecture and self-attention.</p>
+          </article>
+          <article class="resource card">
+            <h4>Practical MLOps Guide</h4>
+            <p>CI/CD, monitoring, and model deployment patterns.</p>
+          </article>
+          <article class="resource card">
+            <h4>Dataset Playbook</h4>
+            <p>Best practices for dataset collection and augmentation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Contact & Mentorship</h2>
+          <p>Have a question or want mentorship? Send us a message and we'll connect you with the right path.</p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> hello@ailearninghub.example</li>
+            <li><strong>Location:</strong> Remote-first</li>
+          </ul>
+        </div>
+        <form class="contact-form card" id="contactForm">
+          <label>Full name<input type="text" name="name" required></label>
+          <label>Email address<input type="email" name="email" required></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send Message</button>
+            <div id="formMsg" class="form-msg" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <p>© <span id="year"></span> AI Learning Hub — Designed for learners.</p>
+        <p class="footer-links">
+          <a href="#privacy">Privacy</a>
+          <a href="#terms">Terms</a>
+          <a href="#contact">Contact</a>
+        </p>
+      </div>
+      <div class="footer-col footer-right">
+        <nav class="socials" aria-label="Social links">
+          <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter">
+            <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+          </a>
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+          </a>
+        </nav>
+        <div class="footer-meta">Built with care • Learn responsibly</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
