@@ -1,0 +1,182 @@
+:root{
+  --bg:#0f1724;
+  --card:#0f1728;
+  --muted:#9aa4b2;
+  --accent-1:linear-gradient(135deg,#6b8cff 0%,#8a4ef6 100%);
+  --accent-2:linear-gradient(135deg,#12c2e9 0%,#c471ed 100%);
+  --glass: rgba(255,255,255,0.04);
+  --glass-2: rgba(255,255,255,0.02);
+  --radius:14px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:linear-gradient(180deg,#071029 0%,#07112a 60%);color:#eaf0f8;line-height:1.5}
+.container{max-width:1150px;margin:0 auto;padding:1rem}
+
+/* Reserve space for the fixed header so page content isn't hidden underneath. */
+main{margin-top:72px}
+
+.site-header{backdrop-filter: blur(6px);background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);position:fixed;top:0;left:0;right:0;width:100%;z-index:1000;border-bottom:1px solid rgba(255,255,255,0.05)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:1rem 0}
+.logo{font-weight:700;font-family:Poppins,Inter;color:#fff;text-decoration:none;font-size:1.05rem;display:inline-flex;align-items:center;gap:.6rem}
+.logo-icon{display:inline-flex;align-items:center;justify-content:center;transform-origin:center}
+.logo-icon svg{display:block}
+.logo-text{display:inline-block}
+
+@keyframes logo-bubble{
+  0%{transform:translateY(0)}
+  50%{transform:translateY(-4px)}
+  100%{transform:translateY(0)}
+}
+.logo-icon svg{animation:logo-bubble 3.6s ease-in-out infinite}
+
+.nav-list{display:flex;gap:1rem;align-items:center;margin:0;padding:0;list-style:none}
+.nav-list a{color:var(--muted);text-decoration:none;padding:0.5rem 0.6rem;border-radius:8px;transition:all .22s}
+.nav-list a:hover{color:#fff;background:var(--glass)}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--muted);margin:4px 0;border-radius:2px}
+
+.hero{padding:3rem 0;background:linear-gradient(180deg, rgba(67,56,202,0.08), transparent 40%)}
+.hero-grid{display:grid;grid-template-columns:1fr 420px;gap:2rem;align-items:center}
+.hero-content h1{font-family:Poppins, Inter;font-size:2.2rem;margin:0 0 .6rem;color:#ffffff;position:relative}
+/* Prevent layout shifts: reserve height for two-line hero heading and hide overflow */
+.hero-content h1{min-height:2.8rem;overflow:hidden}
+/* Typing element: reserve horizontal space so the typing animation doesn't shift the image beside it */
+/* Position the typing text absolutely inside the heading on wider screens
+   so its width changes won't reflow surrounding layout (image stays put). */
+/* Typing element: reserve horizontal space so the typing animation doesn't shift the image beside it */
+#heroType{
+  display:inline-block;
+  white-space:nowrap;
+  overflow:hidden;
+  box-sizing:border-box;
+  min-width:34ch;
+  max-width:48ch;
+  vertical-align:middle;
+}
+
+@media (max-width:700px){
+  #heroType{min-width:0;display:block;white-space:normal;max-width:100%}
+}
+.lead{color:var(--muted);max-width:44ch}
+.hero-ctas{margin:1rem 0;display:flex;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1rem;border-radius:10px;text-decoration:none;font-weight:600}
+.btn.primary{background:var(--accent-1);color:#fff;box-shadow:0 8px 24px rgba(106,90,255,0.14);}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+.stats{display:flex;gap:1.2rem;margin-top:1rem;padding:0;list-style:none;color:var(--muted)}
+
+.hero-art img{width:100%;max-width:420px;border-radius:18px;box-shadow:0 20px 50px rgba(8,12,30,0.6);background:var(--glass);animation:floaty 6s ease-in-out infinite}
+
+.section{padding:3rem 0}
+.section h2{margin:0 0 .3rem;color:#fff}
+.section-sub{color:var(--muted);margin-bottom:1rem}
+
+.cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:1.15rem;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6);transition:transform .36s cubic-bezier(.2,.9,.2,1),box-shadow .36s cubic-bezier(.2,.9,.2,1);will-change:transform,box-shadow,opacity}
+.card:focus,.card:hover{transform:translateY(-10px) scale(1.02);box-shadow:0 26px 50px rgba(12,18,45,0.7)}
+
+/* Click reaction: expandable detail panel */
+.card{position:relative}
+.card .detail-panel{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:10px;padding:.8rem;margin-top:.8rem;color:var(--muted);overflow:hidden;max-height:0;opacity:0;transition:max-height .42s cubic-bezier(.2,.9,.2,1),opacity .28s ease,padding .28s ease}
+.card .detail-panel p{margin:0 0 .6rem;color:var(--muted)}
+.card .detail-actions{display:flex;gap:.6rem}
+.card .detail-actions .btn{padding:.45rem .7rem;font-size:.85rem}
+.card.active{transform:translateY(-6px) scale(1.01);box-shadow:0 34px 70px rgba(12,18,45,0.75);border-left:4px solid rgba(123,97,255,0.9)}
+.card.active .detail-panel{max-height:240px;opacity:1;padding:.8rem}
+
+@keyframes floaty{
+  0%{transform:translateY(0) rotate(0.001deg)}
+  50%{transform:translateY(-8px) rotate(-0.4deg)}
+  100%{transform:translateY(0) rotate(0.001deg)}
+}
+
+/* Reveal animation for cards and elements */
+.fade-up{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.9,.2,1)}
+.fade-up.is-visible{opacity:1;transform:translateY(0)}
+
+/* Typing placeholder (no caret) */
+#heroType{display:inline-block;white-space:nowrap;padding-right:0;box-sizing:content-box}
+
+.roadmap .card-icon{width:56px;height:56px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:.6rem;color:#fff}
+.card-icon.blue{background:linear-gradient(135deg,#3b82f6,#7c5cff)}
+.card-icon.purple{background:linear-gradient(135deg,#7c5cff,#b05bff)}
+.card-icon.cyan{background:linear-gradient(135deg,#06b6d4,#7ce0e0);color:#022}
+.card-icon.indigo{background:linear-gradient(135deg,#4f46e5,#8b5cf6)}
+.card-icon.teal{background:linear-gradient(135deg,#06b6d4,#22c1c3);color:#022}
+.card h3{margin:0 0 .4rem}
+.card p{color:var(--muted);margin:0 0 .8rem}
+.card-link{color:#bcd1ff;text-decoration:none;font-weight:600}
+
+.tools-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.tool .tool-icon{font-size:1.8rem;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#111827 0%,#0b1726 100%);color:#9fb7ff;margin-bottom:.6rem}
+.tool .tool-icon i{font-size:20px}
+
+.courses-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.course img{width:100%;height:140px;object-fit:cover;border-radius:10px}
+.course-thumb-placeholder{width:100%;height:140px;background:linear-gradient(180deg,#0b1220 0%,#071029 100%);border-radius:10px;display:block}
+.course-body{padding:.6rem 0}
+.btn.small{padding:.45rem .7rem;font-size:.9rem}
+
+/* Inline SVG thumbnail sizing to match img behaviour */
+.course .course-thumb{width:100%;height:140px;display:block;border-radius:10px;object-fit:cover;background:#0b1220;min-height:140px}
+.course{overflow:hidden}
+
+/* Course card image fallback + button color */
+.course img{background:linear-gradient(180deg,#0b1220 0%,#071029 100%);display:block}
+.course .btn.small{background:linear-gradient(135deg,#06b6d4 0%,#22c1c3 100%);color:#022;box-shadow:0 8px 20px rgba(34,193,195,0.12);border-radius:8px}
+.course .btn.small:hover{filter:brightness(.98);transform:translateY(-2px)}
+
+.career-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.career h4{margin:0 0 .4rem}
+
+.resources-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+
+.contact-grid{display:grid;grid-template-columns:1fr 420px;gap:1.2rem}
+.contact-form label{display:block;margin-bottom:.6rem;color:var(--muted)}
+.contact-form input,.contact-form textarea{width:100%;padding:.6rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#fff}
+.form-actions{display:flex;gap:.8rem;align-items:center}
+.form-msg{color:#9ee7b8;font-weight:600}
+
+/* Contact form: distinct Send Message button color and hover */
+.contact-form .btn.primary{background:linear-gradient(135deg,#3b82f6 0%,#2563eb 100%);color:#fff;box-shadow:0 10px 30px rgba(37,99,235,0.12);border-radius:10px}
+.contact-form .btn.primary:hover{transform:translateY(-3px);filter:brightness(1.02)}
+
+/* Contact form field icons and adjusted colors */
+/* contact form default styles retained above */
+
+.site-footer{padding:1.2rem 0;border-top:1px solid rgba(255,255,255,0.03);margin-top:2rem}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;color:var(--muted);gap:1rem}
+.footer-col{display:flex;flex-direction:column;gap:6px}
+.footer-right{align-items:center}
+.footer-links{margin:0;display:flex;gap:0.8rem}
+.footer-links a{color:var(--muted);text-decoration:none;font-weight:600;padding:4px 6px;border-radius:6px}
+.footer-links a:hover{background:var(--glass);color:#fff}
+.socials{display:flex;gap:.6rem;align-items:center}
+.socials a{color:var(--muted);display:inline-flex;align-items:center;justify-content:center;padding:6px;border-radius:8px}
+.socials a:hover{background:var(--glass);color:#fff}
+.socials svg{display:block}
+.socials i{font-size:18px;line-height:1;color:var(--muted)}
+.footer-meta{font-size:0.9rem;color:var(--muted);margin-top:6px}
+
+@media (max-width:1000px){
+  .cards-grid{grid-template-columns:repeat(2,1fr)}
+  .courses-grid{grid-template-columns:repeat(2,1fr)}
+  .tools-grid{grid-template-columns:repeat(2,1fr)}
+  .career-list{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+  .hero-grid{grid-template-columns:1fr;gap:1rem;text-align:center}
+  .hero-art{order:-1}
+  .contact-grid{grid-template-columns:1fr}
+  .container{padding:1rem}
+  .nav-list{display:none;position:absolute;right:1rem;top:64px;background:var(--glass);padding:.8rem;border-radius:10px;flex-direction:column}
+  .nav-toggle{display:block}
+}
+@media (max-width:420px){
+  .cards-grid{grid-template-columns:1fr}
+  .tools-grid{grid-template-columns:1fr}
+  .courses-grid{grid-template-columns:1fr}
+  .hero-content h1{font-size:1.6rem}
+}
